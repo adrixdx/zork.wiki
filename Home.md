@@ -48,7 +48,7 @@ You decide to walk into the entrance looking for the reason of your presence in 
 	-Win: reach “determination bliss”
 	-Lose: reach “hell of no return”
 		Special endings:
-			-Human ending: reach > converge of decisions>  with the same number of holy & demonic powers.
+			-Human ending: reach “converge of decisions”  with the same number of holy & demonic powers.
 			-Good: purge Angra Mainyu with _frangit peccato_
 			-Bad: kill  Ahura Mazda with _daemon potestatem_
 			-Evil Lord: defeat Angra Mainyu with _daemon potestatem_
