@@ -1,4 +1,5 @@
 Welcome to the zork wiki!
+
 **-Background:***
 “Without knowing how or why, without remember anything, you awake surrounded by darkness, you can't see anything except for an imposing gateway where you can glimpse the words “truth & deceit”.
 You decide to walk into the entrance looking for the reason of your presence in that inhospitable place.”
