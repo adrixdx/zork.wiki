@@ -7,7 +7,7 @@ You decide to walk into the entrance looking for the reason of your presence in 
 **-Map:**
 ![](map zork)
 
--Items y Npc's:
+**-Items y Npc's:**
 -Items:
 		-Powers:
 			-Demonic:
