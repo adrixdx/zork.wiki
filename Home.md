@@ -41,12 +41,14 @@ You decide to walk into the entrance looking for the reason of your presence in 
 			-Caronte, the bargee of the underworld. Found in Sinner's Grotto
 			-Dead in life, a punished soul.
 			-The voice, judgmental entity. (Amesha Spenta)
--Special Feature: decisions gonna change the final and there is no comeback on these. A lot of finals  		     and characters of “true” theology. An odissey to discover your true self. 
--Win/lose conditions: 
+
+**-Special Feature:** decisions gonna change the final and there is no comeback on these. A lot of finals  		     and characters of “true” theology. An odissey to discover your true self. 
+
+**-Win/lose conditions: **
 	-Win: reach “determination bliss”
 	-Lose: reach “hell of no return”
 		Special endings:
-			-Human ending: reach converge of decisions with the same number of holy & 			 demonic powers.
-			-Good: purge Angra Mainyu with frangit peccato
-			-Bad: kill  Ahura Mazda with daemon potestatem
-			-Evil Lord: defeat Angra Mainyu with daemon potestatem
+			-Human ending: reach > converge of decisions>  with the same number of holy & demonic powers.
+			-Good: purge Angra Mainyu with _frangit peccato_
+			-Bad: kill  Ahura Mazda with _daemon potestatem_
+			-Evil Lord: defeat Angra Mainyu with _daemon potestatem_
