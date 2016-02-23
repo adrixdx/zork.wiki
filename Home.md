@@ -34,9 +34,9 @@ You decide to walk into the entrance looking for the reason of your presence in 
 
 		-Weapons:
 
-			-_Daemon potestatem_: given by Asmodeus in pact's room
+			_-_Daemon potestatem_:_ given by Asmodeus in pact's room
 
-			-_Frangit peccato_: given by Uriel in pact's room
+			_-_Frangit peccato_:_ given by Uriel in pact's room
 
 	
 	-Npc:
