@@ -8,35 +8,36 @@ You decide to walk into the entrance looking for the reason of your presence in 
 ![](map zork)
 
 **-Items y Npc's:**
+
 -Items:
 
-		-Powers:
+	-Powers:
 
-			-Demonic:
+		-Demonic:
 
-				-Soul reaper: you are able to kill indistinctly. Given by Abaddon.
+			-Soul reaper: you are able to kill indistinctly. Given by Abaddon.
 
-				-Supremacy: you're the one who is above everything else- Given by Moloch.
+			-Supremacy: you're the one who is above everything else- Given by Moloch.
 
-				-Bloodthirsty desire: your blood is calling for revenge. Given by Arioch.
+			-Bloodthirsty desire: your blood is calling for revenge. Given by Arioch.
 
-				-Destruction: you're the choas personified. Given by Asmodeus.
+			-Destruction: you're the choas personified. Given by Asmodeus.
 
-			-Holy:
+		-Holy:
 
-				-Will of the savior: you're life for the weak. Given by Rafael.
+			-Will of the savior: you're life for the weak. Given by Rafael.
 
-				-Love of protection: you have the power to protect your beloved.Given by Aniel.
+			-Love of protection: you have the power to protect your beloved.Given by Aniel.
 
-				-Absolution: you're free of all your sins. Given by Jehudiel.
+			-Absolution: you're free of all your sins. Given by Jehudiel.
 
-				-Faith: nothing couldn't make you back and nothing gonna stop you now. Given by Uriel.
+			-Faith: nothing couldn't make you back and nothing gonna stop you now. Given by Uriel.
 
-		-Weapons:
+	-Weapons:
 
-			_-_Daemon potestatem_:_ given by Asmodeus in pact's room
+		-Daemon potestatem: given by Asmodeus in pact's room
 
-			_-_Frangit peccato_:_ given by Uriel in pact's room
+		-Frangit peccato: given by Uriel in pact's room
 
 	
 	-Npc:
