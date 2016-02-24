@@ -5,8 +5,7 @@ Welcome to the zork wiki!
 You decide to walk into the entrance looking for the reason of your presence in that inhospitable place.”
 
 **-Map:**
-![](map zork)
-
+![(map zork)]
 **-Items y Npc's:**
 
 -Items:
