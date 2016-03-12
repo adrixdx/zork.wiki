@@ -59,7 +59,7 @@ You decide to walk into the entrance looking for the reason of your presence in 
 
 **-Special Feature:** decisions gonna change the final and there is no comeback on these. A lot of finals  		     and characters of “true” theology. An odissey to discover your true self. 
 
-**-Win/lose conditions: **
+**-Win/lose conditions:**
 	-Win: reach “determination bliss”
 	-Lose: reach “hell of no return”
 		Special endings:
